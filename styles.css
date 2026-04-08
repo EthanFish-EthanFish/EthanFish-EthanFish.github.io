@@ -1,0 +1,33 @@
+/*styles for the body8*/
+body { background-color: #FCEBB6;
+       font-family: Tahoma, Arial, sans-serif;
+	   background-image: url(../images/fadedroad50.jpg);
+	   background-repeat: no-repeat;
+	   background-size: cover;
+	   background-attachment: fixed;
+}
+/*Styles for the wrapper*/
+#wrapper { width: 80%;
+           margin-right: auto;
+		   margin-left: auto;
+		   background-color: #FEFAEB;
+		   color: #330000;
+		   box-shadow: 3px 3px 3px #676767;
+		   min-width: 900px;
+		   max-width: 1280px;
+}
+/*styles for the header*/
+header {
+	background-color: #D2B48C;
+	color: #8C3826;
+	text-align: center;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+/*styles for heading*/
+h1 { font-size: 3em; }
+h2 { color: #8C3826; }
+/*styles for the nav*/
+nav {
+	font-weight: bold;
+	
